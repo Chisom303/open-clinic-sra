@@ -30,6 +30,6 @@
   "devDependencies": {
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
-    "vite": "^6.4.5"
+    "vite": "^8.4.0"
   }
 }
