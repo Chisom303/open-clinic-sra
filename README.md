@@ -102,6 +102,16 @@ back later on the same computer.
   You can edit it, and nothing is sent unless you choose to send it. It never
   includes your answers or results.
 
+## Streamlit version
+
+There is also a Python version built with [Streamlit](https://streamlit.io) in
+[`streamlit/`](streamlit/README.md). It uses the same questions, scoring and
+assessment files, so a file saved in one version loads in the other. Unlike
+the browser version, it runs on a server: answers are kept only in memory for
+the session and are not stored or logged, but they do pass through the server
+hosting the app. If you want answers to stay on your own computer, use the
+browser version above.
+
 ## How scoring works
 
 Each safeguard is weighted by **likelihood × impact**, a method consistent with
@@ -217,6 +227,7 @@ test/                  # scoring, import, and analytics tests
 docs/
   methodology.md       # how risk is calculated, in plain language
   sample-report.pdf    # sample report for a fictional practice
+streamlit/             # Python/Streamlit version (see streamlit/README.md)
 ```
 
 The app deploys to GitHub Pages automatically on every push to `main`

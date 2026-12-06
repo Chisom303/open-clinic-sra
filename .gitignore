@@ -5,3 +5,7 @@ dist/
 # Never commit real assessment exports
 *.assessment.json
 src/generated/
+
+# Python
+__pycache__/
+.pytest_cache/

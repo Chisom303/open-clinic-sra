@@ -1,0 +1,21 @@
+# Settings for the Streamlit version (streamlit/streamlit_app.py).
+# Streamlit Community Cloud only reads this file at the repository root.
+
+[browser]
+# Don't send Streamlit's own usage statistics.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[server]
+# Assessment files are small; keep uploads small too.
+maxUploadSize = 1
+
+[theme]
+base = "light"
+primaryColor = "#1a5fb4"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fa"
+textColor = "#1b2430"
