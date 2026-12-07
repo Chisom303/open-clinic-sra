@@ -1,2 +1,2 @@
-streamlit>=1.50,<2
+streamlit>=1.68.0,<2
 PyYAML>=6.0,<7
