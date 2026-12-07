@@ -22,3 +22,21 @@ jobs:
         run: npm run validate
       - name: Test scoring engine
         run: npm test
+
+  streamlit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: streamlit/requirements.txt
+      - run: pip install -r streamlit/requirements.txt pytest
+      - name: Test Streamlit app (including parity with the JavaScript engine)
+        run: python -m pytest streamlit/tests -v
